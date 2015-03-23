@@ -2,12 +2,12 @@
 
 === Plan for the next 9 weeks: ===
 
-#Read book about git
+# Read book about git
+# Изучение REST API Jenkins 
+# Служба проверки статуса на Raspberry Pi
+# Управление «лампочками» через GPIO
+# Авторизация на jenkins через OpenAuth и хранение параметров соединения локально
+# Конфигурационные параметры (описание проекта) в локальном файле -- конфигурирование через web
+# Complete! 
 #
 #
-#
-#
-#
-#
-#
-#Complete!
