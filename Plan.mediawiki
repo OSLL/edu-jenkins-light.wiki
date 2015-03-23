@@ -1,0 +1,13 @@
+== Broken build indicator ==
+
+=== Plan for the next 9 weeks: ===
+
+#Read book about git
+#
+#
+#
+#
+#
+#
+#
+#Complete!
